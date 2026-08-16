@@ -1,0 +1,22 @@
+{
+  "rateLimits": {
+    "limitId": "legacy",
+    "primary": {
+      "usedPercent": 23,
+      "windowDurationMins": 300,
+      "resetsAt": 1787160600
+    },
+    "secondary": null,
+    "planType": "plus"
+  },
+  "rateLimitsByLimitId": {
+    "codex_other": {
+      "limitId": "codex_other",
+      "primary": {
+        "usedPercent": 88,
+        "windowDurationMins": 300,
+        "resetsAt": 1787159800
+      }
+    }
+  }
+}

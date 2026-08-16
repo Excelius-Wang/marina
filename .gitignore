@@ -1,0 +1,9 @@
+# Internal planning documents are kept local and are not published.
+docs/
+
+# Local build products and machine-specific Xcode state.
+.build/
+.DS_Store
+DerivedData/
+*.xcuserstate
+xcuserdata/

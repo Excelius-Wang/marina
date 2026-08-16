@@ -1,0 +1,179 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000020 /* MarinaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000010 /* MarinaApp.swift */; };
+		A00000000000000000000021 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000011 /* AppDelegate.swift */; };
+		A00000000000000000000022 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012 /* AppModel.swift */; };
+		A00000000000000000000023 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013 /* DashboardView.swift */; };
+		A00000000000000000000024 /* TopPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014 /* TopPanelController.swift */; };
+		A00000000000000000000025 /* IslandView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015 /* IslandView.swift */; };
+		A00000000000000000000043 /* MarinaCore in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000050 /* libMarinaCore.a */; };
+		A00000000000000000000044 /* MarinaAdapters in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000051 /* libMarinaAdapters.a */; };
+		A00000000000000000000080 /* AgentSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000054 /* AgentSession.swift */; };
+		A00000000000000000000081 /* UsageSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000055 /* UsageSnapshot.swift */; };
+		A00000000000000000000082 /* AttentionOrdering.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000056 /* AttentionOrdering.swift */; };
+		A00000000000000000000083 /* DashboardEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000057 /* DashboardEngine.swift */; };
+		A0000000000000000000008B /* IslandLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000005C /* IslandLayout.swift */; };
+		A0000000000000000000008C /* UsageStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000005D /* UsageStatus.swift */; };
+		A0000000000000000000008D /* CodexUsageSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000005E /* CodexUsageSource.swift */; };
+		A0000000000000000000008E /* CodexAppServerClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000005F /* CodexAppServerClient.swift */; };
+		A00000000000000000000084 /* PreviewAdapters.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000058 /* PreviewAdapters.swift */; };
+		B00000000000000000000002 /* ProductionAdapters.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* ProductionAdapters.swift */; };
+		A00000000000000000000085 /* HookMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000059 /* HookMessage.swift */; };
+		A00000000000000000000086 /* HookMessageCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000005A /* HookMessageCodec.swift */; };
+		A00000000000000000000087 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000005B /* main.swift */; };
+		A00000000000000000000088 /* MarinaCore in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000050 /* libMarinaCore.a */; };
+		A0000000000000000000008A /* MarinaHookIPC in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000052 /* libMarinaHookIPC.a */; };
+		C00000000000000000000001 /* CodexHookAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000011 /* CodexHookAdapter.swift */; };
+		C00000000000000000000002 /* HookEventSocket.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000012 /* HookEventSocket.swift */; };
+		C00000000000000000000003 /* HookCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000013 /* HookCommand.swift */; };
+		C00000000000000000000004 /* CodexHookEventSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000014 /* CodexHookEventSource.swift */; };
+		C00000000000000000000005 /* CodexHookInstaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000015 /* CodexHookInstaller.swift */; };
+		C00000000000000000000006 /* MarinaHookIPC in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000052 /* libMarinaHookIPC.a */; };
+		C00000000000000000000007 /* MarinaHookIPC in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000052 /* libMarinaHookIPC.a */; };
+		C00000000000000000000008 /* marina-hook in Embed Helpers */ = {isa = PBXBuildFile; fileRef = A00000000000000000000053 /* marina-hook */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		C00000000000000000000009 /* CodexHookInstallation.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000016 /* CodexHookInstallation.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A00000000000000000000090 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = A00000000000000000000060; remoteInfo = MarinaCore; };
+		A00000000000000000000091 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = A00000000000000000000061; remoteInfo = MarinaAdapters; };
+		A00000000000000000000092 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = A00000000000000000000060; remoteInfo = MarinaCore; };
+		A00000000000000000000094 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = A00000000000000000000062; remoteInfo = MarinaHookIPC; };
+		C00000000000000000000020 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = A00000000000000000000062; remoteInfo = MarinaHookIPC; };
+		C00000000000000000000021 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = A00000000000000000000062; remoteInfo = MarinaHookIPC; };
+		C00000000000000000000022 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = A00000000000000000000063; remoteInfo = MarinaHook; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C00000000000000000000040 /* Embed Helpers */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Helpers;
+			dstSubfolderSpec = 1;
+			files = (
+				C00000000000000000000008 /* marina-hook in Embed Helpers */,
+			);
+			name = "Embed Helpers";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000005 /* Marina.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Marina.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000010 /* MarinaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarinaApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000011 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A00000000000000000000012 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A00000000000000000000013 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		A00000000000000000000014 /* TopPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopPanelController.swift; sourceTree = "<group>"; };
+		A00000000000000000000015 /* IslandView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IslandView.swift; sourceTree = "<group>"; };
+		A00000000000000000000050 /* libMarinaCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libMarinaCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000051 /* libMarinaAdapters.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libMarinaAdapters.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000052 /* libMarinaHookIPC.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libMarinaHookIPC.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000053 /* marina-hook */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "marina-hook"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000054 /* AgentSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sessions/AgentSession.swift; sourceTree = "<group>"; };
+		A00000000000000000000055 /* UsageSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Usage/UsageSnapshot.swift; sourceTree = "<group>"; };
+		A00000000000000000000056 /* AttentionOrdering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attention/AttentionOrdering.swift; sourceTree = "<group>"; };
+		A00000000000000000000057 /* DashboardEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard/DashboardEngine.swift; sourceTree = "<group>"; };
+		A00000000000000000000058 /* PreviewAdapters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preview/PreviewAdapters.swift; sourceTree = "<group>"; };
+		A00000000000000000000059 /* HookMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HookMessage.swift; sourceTree = "<group>"; };
+		A0000000000000000000005A /* HookMessageCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HookMessageCodec.swift; sourceTree = "<group>"; };
+		A0000000000000000000005B /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		A0000000000000000000005C /* IslandLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Presentation/IslandLayout.swift; sourceTree = "<group>"; };
+		A0000000000000000000005D /* UsageStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Usage/UsageStatus.swift; sourceTree = "<group>"; };
+		A0000000000000000000005E /* CodexUsageSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Codex/CodexUsageSource.swift; sourceTree = "<group>"; };
+		A0000000000000000000005F /* CodexAppServerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Codex/CodexAppServerClient.swift; sourceTree = "<group>"; };
+		B00000000000000000000001 /* ProductionAdapters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Production/ProductionAdapters.swift; sourceTree = "<group>"; };
+		C00000000000000000000011 /* CodexHookAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexHookAdapter.swift; sourceTree = "<group>"; };
+		C00000000000000000000012 /* HookEventSocket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HookEventSocket.swift; sourceTree = "<group>"; };
+		C00000000000000000000013 /* HookCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HookCommand.swift; sourceTree = "<group>"; };
+		C00000000000000000000014 /* CodexHookEventSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Codex/CodexHookEventSource.swift; sourceTree = "<group>"; };
+		C00000000000000000000015 /* CodexHookInstaller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Codex/CodexHookInstaller.swift; sourceTree = "<group>"; };
+		C00000000000000000000016 /* CodexHookInstallation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Codex/CodexHookInstallation.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000008 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (C00000000000000000000007 /* MarinaHookIPC in Frameworks */, A00000000000000000000044 /* MarinaAdapters in Frameworks */, A00000000000000000000043 /* MarinaCore in Frameworks */,); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000065 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000068 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (C00000000000000000000006 /* MarinaHookIPC in Frameworks */, A00000000000000000000088 /* MarinaCore in Frameworks */,); runOnlyForDeploymentPostprocessing = 0; };
+		A0000000000000000000006B /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A0000000000000000000006E /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A0000000000000000000008A /* MarinaHookIPC in Frameworks */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000002 = {isa = PBXGroup; children = (A00000000000000000000004 /* MarinaApp */, A00000000000000000000045 /* MarinaKit Sources */, A00000000000000000000003 /* Products */,); sourceTree = "<group>"; };
+		A00000000000000000000003 /* Products */ = {isa = PBXGroup; children = (A00000000000000000000005 /* Marina.app */, A00000000000000000000050 /* libMarinaCore.a */, A00000000000000000000051 /* libMarinaAdapters.a */, A00000000000000000000052 /* libMarinaHookIPC.a */, A00000000000000000000053 /* marina-hook */,); name = Products; sourceTree = "<group>"; };
+		A00000000000000000000004 /* MarinaApp */ = {isa = PBXGroup; children = (A00000000000000000000010 /* MarinaApp.swift */, A00000000000000000000011 /* AppDelegate.swift */, A00000000000000000000012 /* AppModel.swift */, A00000000000000000000013 /* DashboardView.swift */, A00000000000000000000015 /* IslandView.swift */, A00000000000000000000014 /* TopPanelController.swift */,); name = MarinaApp; path = App/MarinaApp; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000045 /* MarinaKit Sources */ = {isa = PBXGroup; children = (A00000000000000000000046 /* MarinaCore */, A00000000000000000000047 /* MarinaAdapters */, A00000000000000000000048 /* MarinaHookIPC */, A00000000000000000000049 /* MarinaHook */,); name = "MarinaKit Sources"; path = Packages/MarinaKit/Sources; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000046 /* MarinaCore */ = {isa = PBXGroup; children = (A00000000000000000000054 /* AgentSession.swift */, A00000000000000000000055 /* UsageSnapshot.swift */, A0000000000000000000005D /* UsageStatus.swift */, A00000000000000000000056 /* AttentionOrdering.swift */, A00000000000000000000057 /* DashboardEngine.swift */, A0000000000000000000005C /* IslandLayout.swift */,); path = MarinaCore; sourceTree = "<group>"; };
+		A00000000000000000000047 /* MarinaAdapters */ = {isa = PBXGroup; children = (A00000000000000000000058 /* PreviewAdapters.swift */, B00000000000000000000001 /* ProductionAdapters.swift */, A0000000000000000000005E /* CodexUsageSource.swift */, A0000000000000000000005F /* CodexAppServerClient.swift */, C00000000000000000000014 /* CodexHookEventSource.swift */, C00000000000000000000015 /* CodexHookInstaller.swift */, C00000000000000000000016 /* CodexHookInstallation.swift */,); path = MarinaAdapters; sourceTree = "<group>"; };
+		A00000000000000000000048 /* MarinaHookIPC */ = {isa = PBXGroup; children = (A00000000000000000000059 /* HookMessage.swift */, A0000000000000000000005A /* HookMessageCodec.swift */, C00000000000000000000011 /* CodexHookAdapter.swift */, C00000000000000000000012 /* HookEventSocket.swift */, C00000000000000000000013 /* HookCommand.swift */,); path = MarinaHookIPC; sourceTree = "<group>"; };
+		A00000000000000000000049 /* MarinaHook */ = {isa = PBXGroup; children = (A0000000000000000000005B /* main.swift */,); path = MarinaHook; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000006 /* Marina */ = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000035 /* Build configuration list for PBXNativeTarget "Marina" */; buildPhases = (A00000000000000000000007 /* Sources */, A00000000000000000000008 /* Frameworks */, A00000000000000000000009 /* Resources */, C00000000000000000000040 /* Embed Helpers */,); buildRules = (); dependencies = (A000000000000000000000A0 /* PBXTargetDependency */, A000000000000000000000A1 /* PBXTargetDependency */, C00000000000000000000031 /* PBXTargetDependency */, C00000000000000000000032 /* PBXTargetDependency */,); name = Marina; productName = Marina; productReference = A00000000000000000000005 /* Marina.app */; productType = "com.apple.product-type.application"; };
+		A00000000000000000000060 /* MarinaCore */ = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000070 /* Build configuration list for PBXNativeTarget "MarinaCore" */; buildPhases = (A00000000000000000000064 /* Sources */, A00000000000000000000065 /* Frameworks */,); buildRules = (); dependencies = (); name = MarinaCore; productName = MarinaCore; productReference = A00000000000000000000050 /* libMarinaCore.a */; productType = "com.apple.product-type.library.static"; };
+		A00000000000000000000061 /* MarinaAdapters */ = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000071 /* Build configuration list for PBXNativeTarget "MarinaAdapters" */; buildPhases = (A00000000000000000000067 /* Sources */, A00000000000000000000068 /* Frameworks */,); buildRules = (); dependencies = (A000000000000000000000A2 /* PBXTargetDependency */, C00000000000000000000030 /* PBXTargetDependency */,); name = MarinaAdapters; productName = MarinaAdapters; productReference = A00000000000000000000051 /* libMarinaAdapters.a */; productType = "com.apple.product-type.library.static"; };
+		A00000000000000000000062 /* MarinaHookIPC */ = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000072 /* Build configuration list for PBXNativeTarget "MarinaHookIPC" */; buildPhases = (A0000000000000000000006A /* Sources */, A0000000000000000000006B /* Frameworks */,); buildRules = (); dependencies = (); name = MarinaHookIPC; productName = MarinaHookIPC; productReference = A00000000000000000000052 /* libMarinaHookIPC.a */; productType = "com.apple.product-type.library.static"; };
+		A00000000000000000000063 /* MarinaHook */ = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000073 /* Build configuration list for PBXNativeTarget "MarinaHook" */; buildPhases = (A0000000000000000000006D /* Sources */, A0000000000000000000006E /* Frameworks */,); buildRules = (); dependencies = (A000000000000000000000A4 /* PBXTargetDependency */,); name = MarinaHook; productName = MarinaHook; productReference = A00000000000000000000053 /* marina-hook */; productType = "com.apple.product-type.tool"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2660; LastUpgradeCheck = 2660; TargetAttributes = {A00000000000000000000006 = {CreatedOnToolsVersion = 26.6; }; A00000000000000000000060 = {CreatedOnToolsVersion = 26.6; }; A00000000000000000000061 = {CreatedOnToolsVersion = 26.6; }; A00000000000000000000062 = {CreatedOnToolsVersion = 26.6; }; A00000000000000000000063 = {CreatedOnToolsVersion = 26.6; }; }; }; buildConfigurationList = A00000000000000000000032 /* Build configuration list for PBXProject "Marina" */; compatibilityVersion = "Xcode 15.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = A00000000000000000000002; productRefGroup = A00000000000000000000003 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000006 /* Marina */, A00000000000000000000060 /* MarinaCore */, A00000000000000000000061 /* MarinaAdapters */, A00000000000000000000062 /* MarinaHookIPC */, A00000000000000000000063 /* MarinaHook */,); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000009 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000007 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000021 /* AppDelegate.swift in Sources */, A00000000000000000000022 /* AppModel.swift in Sources */, A00000000000000000000023 /* DashboardView.swift in Sources */, A00000000000000000000025 /* IslandView.swift in Sources */, A00000000000000000000020 /* MarinaApp.swift in Sources */, A00000000000000000000024 /* TopPanelController.swift in Sources */,); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000064 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000080 /* AgentSession.swift in Sources */, A00000000000000000000081 /* UsageSnapshot.swift in Sources */, A0000000000000000000008C /* UsageStatus.swift in Sources */, A00000000000000000000082 /* AttentionOrdering.swift in Sources */, A00000000000000000000083 /* DashboardEngine.swift in Sources */, A0000000000000000000008B /* IslandLayout.swift in Sources */,); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000067 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000084 /* PreviewAdapters.swift in Sources */, B00000000000000000000002 /* ProductionAdapters.swift in Sources */, A0000000000000000000008D /* CodexUsageSource.swift in Sources */, A0000000000000000000008E /* CodexAppServerClient.swift in Sources */, C00000000000000000000004 /* CodexHookEventSource.swift in Sources */, C00000000000000000000005 /* CodexHookInstaller.swift in Sources */, C00000000000000000000009 /* CodexHookInstallation.swift in Sources */,); runOnlyForDeploymentPostprocessing = 0; };
+		A0000000000000000000006A /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000085 /* HookMessage.swift in Sources */, A00000000000000000000086 /* HookMessageCodec.swift in Sources */, C00000000000000000000001 /* CodexHookAdapter.swift in Sources */, C00000000000000000000002 /* HookEventSocket.swift in Sources */, C00000000000000000000003 /* HookCommand.swift in Sources */,); runOnlyForDeploymentPostprocessing = 0; };
+		A0000000000000000000006D /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000087 /* main.swift in Sources */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A000000000000000000000A0 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A00000000000000000000060 /* MarinaCore */; targetProxy = A00000000000000000000090 /* PBXContainerItemProxy */; };
+		A000000000000000000000A1 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A00000000000000000000061 /* MarinaAdapters */; targetProxy = A00000000000000000000091 /* PBXContainerItemProxy */; };
+		A000000000000000000000A2 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A00000000000000000000060 /* MarinaCore */; targetProxy = A00000000000000000000092 /* PBXContainerItemProxy */; };
+		A000000000000000000000A4 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A00000000000000000000062 /* MarinaHookIPC */; targetProxy = A00000000000000000000094 /* PBXContainerItemProxy */; };
+		C00000000000000000000030 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A00000000000000000000062 /* MarinaHookIPC */; targetProxy = C00000000000000000000020 /* PBXContainerItemProxy */; };
+		C00000000000000000000031 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A00000000000000000000062 /* MarinaHookIPC */; targetProxy = C00000000000000000000021 /* PBXContainerItemProxy */; };
+		C00000000000000000000032 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A00000000000000000000063 /* MarinaHook */; targetProxy = C00000000000000000000022 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000030 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_STRICT_OBJC_MSGSEND = YES; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_OPTIMIZATION_LEVEL = 0; MACOSX_DEPLOYMENT_TARGET = 14.0; ONLY_ACTIVE_ARCH = YES; SDKROOT = macosx; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_VERSION = 6.0; }; name = Debug; };
+		A00000000000000000000031 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES; COPY_PHASE_STRIP = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; ENABLE_STRICT_OBJC_MSGSEND = YES; GCC_C_LANGUAGE_STANDARD = gnu17; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_VERSION = 6.0; }; name = Release; };
+		A00000000000000000000033 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 1; ENABLE_DEBUG_DYLIB = NO; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = Marina; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools"; INFOPLIST_KEY_LSUIElement = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MACOSX_DEPLOYMENT_TARGET = 14.0; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = dev.marina.app; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SUPPORTED_PLATFORMS = macosx; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 6.0; }; name = Debug; };
+		A00000000000000000000034 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 1; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = Marina; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools"; INFOPLIST_KEY_LSUIElement = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MACOSX_DEPLOYMENT_TARGET = 14.0; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = dev.marina.app; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SUPPORTED_PLATFORMS = macosx; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 6.0; }; name = Release; };
+		A00000000000000000000074 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {DEFINES_MODULE = YES; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = MarinaCore; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SKIP_INSTALL = YES; SWIFT_VERSION = 6.0; }; name = Debug; };
+		A00000000000000000000075 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {DEFINES_MODULE = YES; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = MarinaCore; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SKIP_INSTALL = YES; SWIFT_VERSION = 6.0; }; name = Release; };
+		A00000000000000000000076 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {DEFINES_MODULE = YES; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = MarinaAdapters; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SKIP_INSTALL = YES; SWIFT_VERSION = 6.0; }; name = Debug; };
+		A00000000000000000000077 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {DEFINES_MODULE = YES; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = MarinaAdapters; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SKIP_INSTALL = YES; SWIFT_VERSION = 6.0; }; name = Release; };
+		A00000000000000000000078 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {DEFINES_MODULE = YES; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = MarinaHookIPC; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SKIP_INSTALL = YES; SWIFT_VERSION = 6.0; }; name = Debug; };
+		A00000000000000000000079 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {DEFINES_MODULE = YES; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = MarinaHookIPC; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SKIP_INSTALL = YES; SWIFT_VERSION = 6.0; }; name = Release; };
+		A0000000000000000000007A /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "marina-hook"; SDKROOT = macosx; SKIP_INSTALL = YES; SWIFT_VERSION = 6.0; }; name = Debug; };
+		A0000000000000000000007B /* Release */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "marina-hook"; SDKROOT = macosx; SKIP_INSTALL = YES; SWIFT_VERSION = 6.0; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000032 /* Build configuration list for PBXProject "Marina" */ = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000030 /* Debug */, A00000000000000000000031 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000035 /* Build configuration list for PBXNativeTarget "Marina" */ = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000033 /* Debug */, A00000000000000000000034 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000070 /* Build configuration list for PBXNativeTarget "MarinaCore" */ = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000074 /* Debug */, A00000000000000000000075 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000071 /* Build configuration list for PBXNativeTarget "MarinaAdapters" */ = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000076 /* Debug */, A00000000000000000000077 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000072 /* Build configuration list for PBXNativeTarget "MarinaHookIPC" */ = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000078 /* Debug */, A00000000000000000000079 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000073 /* Build configuration list for PBXNativeTarget "MarinaHook" */ = {isa = XCConfigurationList; buildConfigurations = (A0000000000000000000007A /* Debug */, A0000000000000000000007B /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}
