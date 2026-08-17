@@ -2,31 +2,42 @@
 
 ## Goal
 
-Make Codex session activation use one accurate flow everywhere: enable Marina's handlers, run
-`/hooks` in the current Codex session, trust the six Marina handlers, and send the next message.
-No normal activation step may tell the user to restart Codex.
+Determine why Marina's Codex onboarding has more friction than TokenRemain, CodexBar, and
+Island tools, and identify the smallest safe production flow without weakening Marina's
+privacy or Codex's trust boundary.
 
 ## Current state
 
-- The first Marina app, package, license, and README updates are being published from this
-  working tree. Internal planning under `docs/` stays local via `.gitignore`.
-- Hover-only Island interaction, Codex session pipeline, and the safe hook installer are in
-  `App/` and `Packages/MarinaKit`.
-- `CodexHookInstallation.activationInstructions` is the single source for App success guidance.
-  It tells the user to run `/hooks` in the current Codex session, review and trust the six
-  Marina handlers, and send the next message. README.md and README.zh-CN.md describe the same
-  flow and contain no normal restart instruction.
-- Marina adds six handlers while preserving other tools' hooks, installs a stable helper, and
-  never bypasses Codex hook trust.
-- Package tests, strict Swift formatting, Debug build, and signature verification last passed
-  in this working tree. The AF_UNIX bind test is skipped only in the managed Codex sandbox.
-- No Marina helper or `~/.codex/hooks.json` mutation has been performed by this development work.
+- HEAD `5894c89` contains the first Marina macOS Island, live Codex usage, the six-event Codex
+  session pipeline, and the safe user-level Hook installer. That implementation and its tests
+  were verified before publication.
+- The user enabled Marina's handlers and reported that they are visible in the current Codex
+  `/hooks` browser. This research did not modify the user's Codex configuration.
+- The primary-source comparison is in ignored internal documentation at
+  `docs/research/onboarding-friction-comparison.md`; it is not part of the public repository.
+- TokenRemain's core path is quota/cost collection and needs no live lifecycle Hooks. CodexBar's
+  optional Agent Sessions use process and bounded rollout/transcript metadata, trading exact
+  waiting/approval states and a wider privacy surface for lower setup friction.
+- Open Vibe Island also installs Codex Hooks and explicitly requires the upstream `/hooks` trust
+  review. It reduces perceived friction by restoring cached/rollout-derived sessions before the
+  precise Hook path is active. Vibe Island advertises zero config, but its App implementation is
+  closed and its trust/data-source behavior cannot be verified.
+- Official Codex behavior is the irreducible boundary: non-managed command Hooks are skipped
+  until the user reviews their exact definitions. Plugins use the same review flow; silently
+  writing trust records or using the dangerous bypass flag is not a Marina product option.
+- Product direction: usage remains ready immediately; precise live sessions are an optional
+  enhancement. Keep one explicit install confirmation and one Codex `/hooks` review, then mark
+  the connection active from the first valid event. Restart and “send a test message” are not
+  production onboarding steps.
+- The only tracked working-tree change is a pre-existing `.gitignore` addition for `screenshots/`;
+  this research did not create or modify it.
 
 ### Decisions
 
-- Test the public installation guidance value rather than AppKit `NSAlert` internals.
-- Keep activation explicit: Marina installs handlers, while Codex remains responsible for review
-  and trust through `/hooks`.
+- Do not bypass Codex Hook trust or pretend that another Hook-based tool can safely remove it.
+- Improve the onboarding presentation before adding process/rollout fallback discovery.
+- Any future approximate session preview must be a separate opt-in with an explicit privacy
+  explanation; Marina must not silently scan transcripts.
 
 ## Next action
 
@@ -35,9 +46,11 @@ None — complete
 ## Verification
 
 ```sh
-git status --short
-git log -1 --oneline
+git check-ignore -v docs/research/onboarding-friction-comparison.md
+rg -n 'OpenAI Codex Hooks|TokenRemain|CodexBar|Open Vibe Island|Vibe Island' \
+  docs/research/onboarding-friction-comparison.md
+git status --short --ignored
 ```
 
-Success: the Marina app, package, license, and README updates are committed and pushed; the
-working tree is clean except for ignored local `docs/`.
+Success: the comparison cites primary sources, the report is ignored under `docs/`, public code
+and documentation are unchanged, and no user configuration was modified by the research.

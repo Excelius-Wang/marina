@@ -1,5 +1,6 @@
 # Internal planning documents are kept local and are not published.
 docs/
+screenshots/
 
 # Local build products and machine-specific Xcode state.
 .build/
